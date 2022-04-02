@@ -1,5 +1,8 @@
 # `` Pentest `` 
 
+## Nmap
+
+
 ## Privilege Escalation Windows
 
 * [SeImpersonatePrivilege Enabled](https://binaryregion.wordpress.com/2021/06/14/privilege-escalation-windows-juicypotato-exe/)
@@ -43,6 +46,7 @@
 * Content-type json
 
         curl -H "Content-type: application/json" -d "variables" -XPOST http://
+
 * Upload file
 
         curl -F "file=file.txt" http://
@@ -51,6 +55,10 @@
 
         curl https://example.com --resolve 'example.com:443:192.0.2.17'
         
-        
- 
+## Shell
+
+* bash
+
+       script /dev/null -c bash
+
  
